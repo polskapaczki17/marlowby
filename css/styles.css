@@ -21,13 +21,43 @@
 .bg-light {
     background-color: var(--light-green) !important;
 }
-nav ul{
+.navbar-nav {
     display: flex;
     align-items: center;
-    justify-content: center;
-    gap: 87px;
-    list-style: center;
+    gap: 100px;
+    margin: 0;
     padding: 0;
-    margin: -15pt -65pt -40pt;
-    font-family: "Roboto slab", sans-serif;
+}
+
+.navbar-nav .nav-link {
+    font-family: "Roboto Slab", sans-serif;
+    font-size: 18pt;
+    white-space: nowrap;
+}
+
+.navbar-nav .dropdown {
+    position: relative;
+}
+
+.navbar-nav .dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: auto;
+    margin-top: 5px;
+    min-width: 160px;
+    display: none;
+}
+
+.navbar-nav .dropdown-menu.show {
+    display: block;
+}
+
+.dropdown-menu .dropdown-item {
+    font-size: 12pt;
+    padding: 10px 15px;
+}
+
+.dropdown-menu .dropdown-item:hover {
+    background-color: #e9ecef;
 }
