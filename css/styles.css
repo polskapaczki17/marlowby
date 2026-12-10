@@ -1,5 +1,33 @@
-/*
-	Author: William Watts
-	Date: 12/8/2026
-	File Name: styles.css
-*/
+
+:root {
+    --dark-green: #3B5F6E;
+    --button-green: #198754;
+}
+.navbar {
+    background-color: var(--dark-green) !important;
+}
+.welcome-banner {
+    background-color: var(--dark-green);
+}
+.btn-success {
+    background-color: var(--button-green);
+    border-color: var(--button-green);
+}
+.btn-success:hover {
+    background-color: white;
+    border-color: white;
+}
+
+.bg-light {
+    background-color: var(--light-green) !important;
+}
+nav ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 87px;
+    list-style: center;
+    padding: 0;
+    margin: -15pt -65pt -40pt;
+    font-family: "Roboto slab", sans-serif;
+}
