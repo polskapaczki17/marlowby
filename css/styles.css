@@ -1,7 +1,6 @@
-
 :root {
     --dark-green: #3B5F6E;
-    --button-green: #198754;
+    --button-green: white;
 }
 .navbar {
     background-color: var(--dark-green) !important;
@@ -60,4 +59,70 @@
 
 .dropdown-menu .dropdown-item:hover {
     background-color: #e9ecef;
+}
+
+.signup-container{
+    text-align: center;
+    margin-bottum: 10px;
+}
+.signup-section {
+    min-height: 111pt;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+    color: white;
+}
+
+.signup-container h1{
+    text-align: center;
+    margin: 10px;
+    font-family: "Roboto", sans-serif;
+}
+
+.signup-btn{
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: black;
+    border: none;
+    padding: 12px 22px;
+    margin: 10px 0 30px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+    transition: all 0.25s ease;
+}
+.signup-btn:hover{
+     background: linear-gradient(135deg, #1d4ed8, #1e40af);
+    transform: translateY(-2px);
+    box-shadow: 0 7px 18px rgba(37, 99, 235, 0.35);
+}
+
+.signup-container .form-label{
+    font-size: 16px;
+    margin: 16px;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 160px;
+    padding: 25px 0 10px;
+    background-color: #3B5F6E;
+}
+footer a{
+    color: black;
+    text-decoration: black;
+}
+
+footer p{
+    color: black;
+}
+
+.copyright {
+    margin-top: auto;
+    margin-bottom: 0;
 }
