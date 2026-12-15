@@ -23,7 +23,16 @@ File: index.html
 
         <!-- Link to our own JavaScript file -->
         <script src="scripts/script.js" defer></script>
+
+        <!-- Favicon -->
+        <link rel="icon" type="image/png" href="marlowby-favicon/favicon-96x96.png?v=1" sizes="96x96"/>
+        <link rel="icon" type="image/svg+xml" href="marlowby-favicon/favicon.svg?v=1" />
+        <link rel="shortcut icon" href="marlowby-favicon/favicon.ico?v=1" />
+        <link rel="apple-touch-icon" sizes="180x180" href="marlowby-favicon/apple-touch-icon.png?v=1"/>
+        <meta name="apple-mobile-web-app-title" content="Marlowby" />
+        <link rel="manifest" href="marlowby-favicon/site.webmanifest?v=1"/>
     </head>
+    
     <body>
         <!-- Navigation Bar -->
         <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
@@ -85,8 +94,8 @@ File: index.html
 
                 <!-- Overlay text on the image that welcomes the user -->
                 <div class="tablet-desktop d-none d-md-block hero-text text-white card-img-overlay d-flex flex-column align-items-center text-center"> <!--justify-content-center-->
-                    <h1 class="card-title fw-bold">Welcome to Marlowby!</h1>
-                    <p class="card-text fs-5 fw-semibold">Explore your city, one box at a time</p>
+                    <h1 class="card-title fw-bold"><mark>Welcome to Marlowby!</mark></h1>
+                    <p class="card-text fs-5 fw-semibold"><mark>Explore your city, one box at a time</mark></p>
                     <a href="#signup" class="signup border-0 btn btn-primary mt-2">Join the tour!</a>
                 </div>
             </div>
@@ -106,7 +115,11 @@ File: index.html
                     <!-- Section Text -->
                     <div class="col-md-6">
                         <h2>How It Works</h2>
-                        <p>Information about how the monthly subscription boxes work.</p>
+                        <p>
+                            We are a subscription service that shows off the 
+                            best local products sourced from small businesses 
+                            across the United States.
+                        </p>
                     </div>
 
                     <!-- Section Image -->
@@ -121,7 +134,13 @@ File: index.html
                 <div class="row align-items-center g-4">
                     <div class="col-md-6">
                         <h2>Featured Cities</h2>
-                        <p>Information about cities featured in monthly boxes.</p>
+                        <p>
+                            With each box, inside is several products
+                            from cities that we work with.
+                            Those cities are: Miami, Nashville,
+                            Los Angeles, Cleveland, Chicago, Minneapolis,
+                            New York, Dallas, and Las Vegas.
+                        </p>
                     </div>
                     <div class="col-md-6">
                         <img src="images/cities.jpg" class="img-fluid rounded-4" alt="Featured cities">
@@ -134,7 +153,7 @@ File: index.html
                 <div class="row align-items-center g-4">
                     <div class="col-md-6">
                         <h2>Local Businesses and Products</h2>
-                        <p>Information about the businesses and products included in each box.</p>
+                        <p>Every box from marlowby comes with a variety of different staples and souvenirs from cities around the USA!</p>
                     </div>
                     <div class="col-md-6">
                         <img src="images/businesses.jpg" class="img-fluid rounded-4" alt="Local businesses">
@@ -150,24 +169,24 @@ File: index.html
                     <!-- Traveler Subscription Plan -->
                     <div class="col-md-4">
                         <div class="card p-3 h-100">
-                            <h3>Plan One</h3>
-                            <p>Subscription information and pricing.</p>
+                            <h3>Traveler</h3>
+                            <p>$15.00</p>
                         </div>
                     </div>
 
                     <!-- Adventurer Subscription Plan -->
                     <div class="col-md-4">
                         <div class="card p-3 h-100">
-                            <h3>Plan Two</h3>
-                            <p>Subscription information and pricing.</p>
+                            <h3>Adventurer</h3>
+                            <p>$30.00</p>
                         </div>
                     </div>
 
                     <!-- Expeditionist Subscription Plan -->
                     <div class="col-md-4">
                         <div class="card p-3 h-100">
-                            <h3>Plan Three</h3>
-                            <p>Subscription information and pricing.</p>
+                            <h3>Expeditionist</h3>
+                            <p>$50.00</p>
                         </div>
                     </div>
                 </div>
@@ -178,7 +197,11 @@ File: index.html
                 <div class="row align-items-center g-4">
                     <div class="col-md-6">
                         <h2>About Marlowby</h2>
-                        <p>General information about the company.</p>
+                        <p>
+                            We are a small, family run company that
+                            is looking to provide fun gifts to people
+                            all across the USA through our service.
+                        </p>
                     </div>
                     <div class="col-md-6">
                         <img src="images/about.jpg" class="img-fluid rounded-4" alt="About Marlowby">
@@ -191,7 +214,12 @@ File: index.html
                 <div class="row align-items-center g-4">
                     <div class="col-md-6">
                         <h2>Our Mission</h2>
-                        <p>Information about supporting local communities and small businesses.</p>
+                        <p>
+                            Our goal is to spread cultures through
+                            products and put a spotlight on small
+                            businesses from different cities one box
+                            at a time.
+                        </p>
                     </div>
                     <div class="col-md-6">
                         <img src="images/mission.jpg" class="img-fluid rounded-4" alt="Our mission">
@@ -230,7 +258,7 @@ File: index.html
             <section class="container my-5 text-center" id="contact">
                 <h2>Contact Us</h2>
                 <p>Email: marlowby@gmail.com</p>
-                <p>Additional contact information goes here.</p>
+                <p>Contact us by email for support.</p>
             </section>
         </main>
 
