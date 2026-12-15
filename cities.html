@@ -23,14 +23,6 @@ File: cities.html
 
         <!-- Link to our own JavaScript file -->
         <script src="scripts/script.js" defer></script>
-
-        <!-- Favicon -->
-        <link rel="icon" type="image/png" href="marlowby-favicon/favicon-96x96.png?v=1" sizes="96x96"/>
-        <link rel="icon" type="image/svg+xml" href="marlowby-favicon/favicon.svg?v=1" />
-        <link rel="shortcut icon" href="marlowby-favicon/favicon.ico?v=1" />
-        <link rel="apple-touch-icon" sizes="180x180" href="marlowby-favicon/apple-touch-icon.png?v=1"/>
-        <meta name="apple-mobile-web-app-title" content="Marlowby" />
-        <link rel="manifest" href="marlowby-favicon/site.webmanifest?v=1"/>
     </head>
     <body>
         <!-- Navigation Bar -->
@@ -78,10 +70,74 @@ File: cities.html
         </nav>
 
         <!-- Main Content of the Website -->
-        <main>
-            <h1>cities</h1>
-        </main>
+        <main class="container my-5">
+            <h1 class="text-center mb-5">Featured Cities</h1>
+            <div class="row g-4">
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <button class="city-card w-100" onclick="window.location.href=''">
+                        <img src="images/city-placeholder.jpg" alt="City 1">
+                        <span>City 1</span>
+                    </button>
+                </div>
 
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <button class="city-card w-100" onclick="window.location.href=''">
+                        <img src="images/city-placeholder.jpg" alt="City 2">
+                        <span>City 2</span>
+                    </button>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <button class="city-card w-100" onclick="window.location.href=''">
+                        <img src="images/city-placeholder.jpg" alt="City 3">
+                        <span>City 3</span>
+                    </button>
+                </div>
+                
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <button class="city-card w-100" onclick="window.location.href=''">
+                        <img src="images/city-placeholder.jpg" alt="City 4">
+                        <span>City 4</span>
+                    </button>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <button class="city-card w-100" onclick="window.location.href='minneapolis-city-page.html'">
+                        <img src="images/minneapolis-city.jpg" alt="Minneapolis">
+                        <span>Minneapolis</span>
+                    </button>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <button class="city-card w-100" onclick="window.location.href='new-york-city.html'">
+                        <img src="images/nyc-times-square.jpg" alt="New York Times Square">
+                        <span>New York</span>
+                    </button>
+                </div>
+                
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <button class="city-card w-100" onclick="window.location.href='las-vegas-city.html'">
+                        <img src="images/lv-city.jpg" alt="Las Vegas">
+                        <span>Las Vegas</span>
+                    </button>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <button class="city-card w-100" onclick="window.location.href='chicago-city-page.html'">
+                        <img src="images/chicago-city.jpg" alt="Chicago">
+                        <span>Chicago</span>
+                    </button>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <button class="city-card w-100" onclick="window.location.href='dallas-city-page.html'">
+                        <img src="images/dallas-city.jpg" alt="Dallas City">
+                        <span>Dallas</span>
+                    </button>
+                </div>
+            </div>
+        </main>
+        
         <!-- Footer at the Bottom of the Website -->
         <footer class="text-white"> <!--text-center py-4-->
             <p>Marlowby</p>
