@@ -1,6 +1,6 @@
 /*
 Author: Dexter Boynton, Santino Taylor, Cameron Krichbaum, William Watts
-Date: 12/13/2026
+Date: 12/14/2026
 File Name: styles.css
 */
 
@@ -124,7 +124,6 @@ main {
 #hero-image {
     width: 100vw;
     height: 87vh;
-    /*filter: blur(1px);*/
 }
 
 .hero-image-gradient1 {
@@ -145,6 +144,16 @@ main {
 
 .hero-text {
     margin-top: 9%;
+    z-index: 10;
+}
+
+mark {
+    background-color: rgba(59, 95, 110, 0.70);
+    color: var(--bs-card-title-color);
+    z-index: 10;
+    border-radius: 15px;
+    padding: 1px 4px;
+    vertical-align: middle;
 }
 
 .signup {
