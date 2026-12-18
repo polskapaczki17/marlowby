@@ -270,6 +270,7 @@ main #list{
     line-height: 1.6;
     margin:20px 20px;
 }
+
 .dallas-image {
     flex: 1;
     min-width: 0;
@@ -312,6 +313,7 @@ main #list{
     line-height: 1.6;
     margin:20px 20px;
 }
+
 .cleveland-image {
     flex: 1;
     min-width: 0;
@@ -352,6 +354,7 @@ main #list{
     line-height: 1.6;
     margin:20px 20px;
 }
+
 .la-image {
     flex: 1;
     min-width: 0;
@@ -392,6 +395,7 @@ main #list{
     line-height: 1.6;
     margin:20px 20px;
 }
+
 .miami-image {
     flex: 1;
     min-width: 0;
@@ -432,7 +436,170 @@ main #list{
     line-height: 1.6;
     margin:20px 20px;
 }
+
 .nashville-image {
+    flex: 1;
+    min-width: 0;
+}
+
+.minneapolis-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    width: 100%;
+    max-width: 100%;
+    padding: 10px 20px;
+}
+
+.minneapolis-image img{
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 50px;
+    margin: 0;
+    padding: 15px;
+    border: 2px solid #444;
+    box-shadow: black;
+}
+
+.minneapolis-text {
+    flex: 0 0 35%;
+    text-align: center;
+    padding: 10px;
+}
+
+.minneapolis-text h2 {
+    margin: 10px 0 20px;
+}
+
+.minneapolis-text p {
+    font-size: 20px;
+    line-height: 1.6;
+    margin:20px 20px;
+}
+
+.minneapolis-image {
+    flex: 1;
+    min-width: 0;
+}
+
+.lv-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    width: 100%;
+    max-width: 100%;
+    padding: 10px 20px;
+}
+
+.lv-image img{
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 50px;
+    margin: 0;
+    padding: 15px;
+    border: 2px solid #444;
+    box-shadow: black;
+}
+
+.lv-text {
+    flex: 0 0 35%;
+    text-align: center;
+    padding: 10px;
+}
+
+.lv-text h2 {
+    margin: 10px 0 20px;
+}
+
+.lv-text p {
+    font-size: 20px;
+    line-height: 1.6;
+    margin:20px 20px;
+}
+
+.lv-image {
+    flex: 1;
+    min-width: 0;
+}
+
+.chicago-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    width: 100%;
+    max-width: 100%;
+    padding: 10px 20px;
+}
+
+.chicago-image img{
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 50px;
+    margin: 0;
+    padding: 15px;
+    border: 2px solid #444;
+    box-shadow: black;
+}
+
+.chicago-text {
+    flex: 0 0 35%;
+    text-align: center;
+    padding: 10px;
+}
+
+.chicago-text h2 {
+    margin: 10px 0 20px;
+}
+
+.chicago-text p {
+    font-size: 20px;
+    line-height: 1.6;
+    margin:20px 20px;
+}
+.chicago-image {
+    flex: 1;
+    min-width: 0;
+}
+
+.new-york-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    width: 100%;
+    max-width: 100%;
+    padding: 10px 20px;
+}
+
+.new-york-image img{
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 50px;
+    margin: 0;
+    padding: 15px;
+    border: 2px solid #444;
+    box-shadow: black;
+}
+
+.new-york-text {
+    flex: 0 0 35%;
+    text-align: center;
+    padding: 10px;
+}
+
+.new-york-text h2 {
+    margin: 10px 0 20px;
+}
+
+.new-york-text p {
+    font-size: 20px;
+    line-height: 1.6;
+    margin:20px 20px;
+}
+.new-york-image {
     flex: 1;
     min-width: 0;
 }
